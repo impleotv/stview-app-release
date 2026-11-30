@@ -16,6 +16,7 @@ permissions:
 
 jobs:
   dispatch:
+    if: startsWith(github.event.release.tag_name || inputs.tag, 'v')
     runs-on: ubuntu-latest
     env:
       SOURCE_REPOSITORY: impleotv/stview-app
