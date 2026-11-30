@@ -1,5 +1,12 @@
 STView release artifacts and download website.
 
+Optional detector weights live in versioned `models-v*` GitHub releases.
+The Windows app and the download page read `models.json`. Keep each asset
+URL immutable. Upload changed weights under a new model tag, then update
+their URL, byte size and SHA-256 in the catalog. Existing app releases
+can share the same assets. Mark model releases as prereleases and disable
+“Set as the latest release” to preserve installer discovery.
+
 The GitHub Pages site is a plain static page. It fetches public release data
 from GitHub at runtime and renders download links for the latest stable release
 plus older versions.

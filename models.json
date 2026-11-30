@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "models": [
+    {
+      "name": "YOLO26 Nano (320)",
+      "file": "yolo26n-320.onnx",
+      "size": 9941470,
+      "sha256": "b9326fe4638dc543c88f9e85c1de9b132d61468ecbbbc995d9d312e2151f555c",
+      "url": "https://github.com/impleotv/stview-app-release/releases/download/models-v1/yolo26n-320.onnx"
+    },
+    {
+      "name": "YOLO26 Small",
+      "file": "yolo26s.onnx",
+      "size": 38290649,
+      "sha256": "47493c1fdc879ddeadff1f16597ab0d9d6434e15d6efc4cf176a51ea88d4f129",
+      "url": "https://github.com/impleotv/stview-app-release/releases/download/models-v1/yolo26s.onnx"
+    },
+    {
+      "name": "RF-DETR Small (FP16)",
+      "file": "rfdetr-small-fp16.onnx",
+      "size": 65915111,
+      "sha256": "3272460efe044cf7251c4763275aa80ab88d23df9b9e6dbcf5380be872ec6f4e",
+      "url": "https://github.com/impleotv/stview-app-release/releases/download/models-v1/rfdetr-small-fp16.onnx"
+    },
+    {
+      "name": "RF-DETR Small (FP32)",
+      "file": "rfdetr-small-fp32.onnx",
+      "size": 122796448,
+      "sha256": "3c16db65d2ef48bad3cd4b273e5963da878cac0debf0f99824d847fd668a2c15",
+      "url": "https://github.com/impleotv/stview-app-release/releases/download/models-v1/rfdetr-small-fp32.onnx"
+    }
+  ]
+}

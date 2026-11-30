@@ -39,6 +39,27 @@ const versionRows = document.querySelector("[data-version-rows]");
 const statusMessage = document.querySelector("[data-status-message]");
 
 init();
+loadModels();
+
+async function loadModels() {
+  const list = document.querySelector("[data-model-downloads]");
+  try {
+    const response = await fetch("models.json");
+    if (!response.ok) throw new Error("Catalog unavailable");
+    const { models } = await response.json();
+    for (const model of models) {
+      const link = document.createElement("a");
+      link.className = "text-link";
+      link.href = model.url;
+      link.textContent = model.name + " (" + formatBytes(model.size) + ")";
+      const item = document.createElement("li");
+      item.append(link);
+      list.append(item);
+    }
+  } catch {
+    list.textContent = "Could not load the detection model catalog.";
+  }
+}
 
 async function init() {
   try {
