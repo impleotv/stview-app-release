@@ -2,18 +2,18 @@
   "schemaVersion": 1,
   "models": [
     {
-      "name": "YOLO26 Nano (320)",
-      "file": "yolo26n-320.onnx",
-      "size": 9941470,
-      "sha256": "b9326fe4638dc543c88f9e85c1de9b132d61468ecbbbc995d9d312e2151f555c",
-      "url": "https://github.com/impleotv/stview-app-release/releases/download/models-v1/yolo26n-320.onnx"
+      "name": "YOLO26 Nano (640)",
+      "file": "yolo26n.onnx",
+      "size": 9941957,
+      "sha256": "2e947b787d9e787b93a16772a5f55b1d4d8c4d86f53146149c5d6a642442d6f7",
+      "url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.onnx"
     },
     {
       "name": "YOLO26 Small",
       "file": "yolo26s.onnx",
-      "size": 38290649,
-      "sha256": "47493c1fdc879ddeadff1f16597ab0d9d6434e15d6efc4cf176a51ea88d4f129",
-      "url": "https://github.com/impleotv/stview-app-release/releases/download/models-v1/yolo26s.onnx"
+      "size": 38291130,
+      "sha256": "d26b65c432111eb95798cd2320603d4d75627605dbec6c6b7f98c499a80e7321",
+      "url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.onnx"
     },
     {
       "name": "RF-DETR Small (FP16)",
