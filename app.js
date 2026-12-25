@@ -44,7 +44,7 @@ loadModels();
 async function loadModels() {
   const list = document.querySelector("[data-model-downloads]");
   try {
-    const response = await fetch("models.json");
+    const response = await fetch("models.json?v=2");
     if (!response.ok) throw new Error("Catalog unavailable");
     const { models } = await response.json();
     for (const model of models) {
@@ -54,7 +54,8 @@ async function loadModels() {
       link.textContent = model.name + " (" + formatBytes(model.size) + ")";
       const item = document.createElement("li");
       item.append(link);
-      list.append(item);
+      const target = model.file.startsWith("traffic-") ? list : document.querySelector("[data-general-models]");
+      target.append(item);
     }
   } catch {
     list.textContent = "Could not load the detection model catalog.";

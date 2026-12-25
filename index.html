@@ -9,7 +9,7 @@
       content="Download STView for Windows, macOS, and Linux. Browse release history and installation instructions."
     >
     <link rel="icon" href="assets/stview-icon.png">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=2">
   </head>
   <body>
     <header class="site-header">
@@ -87,7 +87,16 @@
           <h2 id="models-title">Detection models</h2>
           <p>Download an ONNX file for offline use and select it in Options → Detection.</p>
         </div>
+        <h3>Traffic and aerial video</h3>
+        <p>Detect trucks, cars, people, yachts, ships, pickups, boats, vans, buses and traffic signs.
+          Start with YOLOX Nano for speed or RF-DETR Small for accuracy.</p>
         <ul data-model-downloads></ul>
+        <a class="text-link" href="https://github.com/impleotv/stview-app-release/releases/download/models-v2/MODEL-NOTICES.txt">Traffic model notices and Apache 2.0 license</a>
+        <h3>General-purpose detection</h3>
+        <ul data-general-models></ul>
+        <h3>YOLO26 from Ultralytics</h3>
+        <p>These external links point directly to Ultralytics. Review the <a class="text-link" href="https://www.ultralytics.com/license">Ultralytics license terms</a> before use.</p>
+        <ul><li><a class="text-link" href="https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.onnx">YOLO26 Nano (640) ↗</a></li><li><a class="text-link" href="https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.onnx">YOLO26 Small ↗</a></li></ul>
       </section>
 
       <section id="install" class="section install-section" aria-labelledby="install-title">
@@ -168,6 +177,6 @@
       <a href="https://github.com/impleotv/stview-app-release/releases">GitHub releases</a>
     </footer>
 
-    <script src="app.js"></script>
+    <script src="app.js?v=2"></script>
   </body>
 </html>

@@ -2,18 +2,32 @@
   "schemaVersion": 1,
   "models": [
     {
-      "name": "YOLO26 Nano (640)",
-      "file": "yolo26n.onnx",
-      "size": 9941957,
-      "sha256": "2e947b787d9e787b93a16772a5f55b1d4d8c4d86f53146149c5d6a642442d6f7",
-      "url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.onnx"
+      "name": "Traffic · YOLOX Nano",
+      "file": "traffic-yolox-nano.onnx",
+      "size": 4359349,
+      "sha256": "a05631cf96c26abaf1b6dfb5ed4a1e2416319b91ab72a8c16c67c97f65c3aca1",
+      "url": "https://github.com/impleotv/stview-app-release/releases/download/models-v2/traffic-yolox-nano.onnx"
     },
     {
-      "name": "YOLO26 Small",
-      "file": "yolo26s.onnx",
-      "size": 38291130,
-      "sha256": "d26b65c432111eb95798cd2320603d4d75627605dbec6c6b7f98c499a80e7321",
-      "url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.onnx"
+      "name": "Traffic · YOLOX Small",
+      "file": "traffic-yolox-small.onnx",
+      "size": 37256515,
+      "sha256": "abbbad0b277cea97b32406aa377e46e3c048789fffcd87f44b29a965378933bc",
+      "url": "https://github.com/impleotv/stview-app-release/releases/download/models-v2/traffic-yolox-small.onnx"
+    },
+    {
+      "name": "Traffic · RF-DETR Nano",
+      "file": "traffic-rf-detr-nano.onnx",
+      "size": 108468524,
+      "sha256": "0c92dc50918c25808e9f83c4de99162d5abfce9752e6882da7dd51e8931a9118",
+      "url": "https://github.com/impleotv/stview-app-release/releases/download/models-v2/traffic-rf-detr-nano.onnx"
+    },
+    {
+      "name": "Traffic · RF-DETR Small",
+      "file": "traffic-rf-detr-small.onnx",
+      "size": 115083088,
+      "sha256": "455b27b5ad9a08e06f7a3c183a75448e090add2b9e8399c1367b65871908433b",
+      "url": "https://github.com/impleotv/stview-app-release/releases/download/models-v2/traffic-rf-detr-small.onnx"
     },
     {
       "name": "RF-DETR Small (FP16)",

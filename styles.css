@@ -500,3 +500,8 @@ code {
     padding-bottom: 10px;
   }
 }
+
+#models h3 { margin: 1.6rem 0 .55rem; }
+#models ul { list-style: none; padding: 0; display: grid; gap: .6rem; margin: 1rem 0; }
+#models [data-model-downloads] { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+#models [data-model-downloads] a { display: block; padding: 1rem; border: 1px solid currentColor; border-radius: .6rem; }
