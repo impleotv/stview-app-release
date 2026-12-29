@@ -97,9 +97,8 @@ a {
   gap: 44px;
   align-items: center;
   width: min(1160px, calc(100% - 40px));
-  min-height: calc(100vh - 220px);
   margin: 0 auto;
-  padding: 76px 0 64px;
+  padding: 32px 0 16px;
 }
 
 .hero-copy {
@@ -150,7 +149,7 @@ h3 {
 .hero-actions {
   flex-wrap: wrap;
   gap: 12px;
-  margin-top: 30px;
+  margin-top: 22px;
 }
 
 .button,
@@ -197,12 +196,12 @@ h3 {
 }
 
 .release-panel {
-  padding: 26px;
+  padding: 20px;
 }
 
 .release-panel-top {
   gap: 14px;
-  margin-bottom: 24px;
+  margin-bottom: 14px;
 }
 
 .panel-label,
@@ -219,16 +218,20 @@ h3 {
   font-weight: 900;
 }
 
+.panel-label {
+  margin-bottom: 2px;
+}
+
 .release-meta {
   display: grid;
-  gap: 14px;
-  margin: 0 0 22px;
+  gap: 10px;
+  margin: 0 0 12px;
 }
 
 .release-meta div {
   display: grid;
   gap: 3px;
-  padding-bottom: 14px;
+  padding-bottom: 10px;
   border-bottom: 1px solid var(--line);
 }
 
@@ -246,6 +249,16 @@ h3 {
   width: min(1160px, calc(100% - 40px));
   margin: 0 auto;
   padding: 68px 0;
+}
+
+.downloads-section,
+.install-section {
+  padding-top: 20px;
+  scroll-margin-top: 76px;
+}
+
+#models {
+  padding-bottom: 24px;
 }
 
 .section-heading {
@@ -442,9 +455,13 @@ code {
 
   .hero {
     grid-template-columns: 1fr;
-    gap: 26px;
-    min-height: auto;
-    padding-top: 34px;
+    gap: 20px;
+    padding-top: 20px;
+  }
+
+  .downloads-section,
+  .install-section {
+    scroll-margin-top: 0;
   }
 
   .download-grid,
@@ -465,39 +482,17 @@ code {
     font-size: 2.55rem;
   }
 
-  .hero {
-    padding-bottom: 44px;
-  }
-
   .hero-text {
     font-size: 1.06rem;
-  }
-
-  .hero-actions {
-    margin-top: 22px;
   }
 
   .hero-actions .button {
     width: 100%;
   }
 
-  .release-panel,
   .download-card,
   .install-card {
     padding: 20px;
-  }
-
-  .release-panel-top {
-    margin-bottom: 16px;
-  }
-
-  .release-meta {
-    gap: 10px;
-    margin-bottom: 16px;
-  }
-
-  .release-meta div {
-    padding-bottom: 10px;
   }
 }
 
